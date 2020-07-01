@@ -1,5 +1,3 @@
-# Introducing Polyphony
-
 Polyphony is a new Ruby library for building concurrent applications in Ruby.
 Polyphony provides a comprehensive, structured concurrency model based on Ruby
 fibers and using libev as a high-performance event reactor.
